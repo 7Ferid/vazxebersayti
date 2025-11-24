@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  
+}
+
+.top-header{
+    width: 100%;
+    background: #d83c3c;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.logo-img{
+    height: 45px;
+}
+
+
+.center-social{
+    display: flex;
+    gap: 15px;
+}
+
+.center-social a{
+    color: white;
+    font-size: 22px;
+}
+
+
+.right-search{
+    background: rgba(255,255,255,0.25);
+    border-radius: 25px;
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+}
+
+.right-search input{
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 15px;
+    width: 120px;
+}
+
+.right-search i{
+    color: white;
+    margin-left: 8px;
+}
+
+
+.menu-bar{
+    width: 100%;
+    background: white;
+    padding: 12px 40px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    border-bottom: 1px solid #ddd;
+}
+
+.menu-bar a{
+    text-decoration: none;
+    color: #222;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.menu-bar a:hover{
+    color: #d83c3c;
+}
+.sekil{
+   
+    display:flex;
+justify-content:end;
+
+}
+body {
+    background: #f6f6f6;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.container {
+    width: 1100px;
+    margin: 20px auto;
+    display: flex;
+    gap: 20px;
+}
+
+
+.left-slider {
+    width: 35%;
+    background: white;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.slider-img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.slider-text {
+    margin-top: 10px;
+    font-size: 15px;
+    line-height: 20px;
+}
+
+
+.main-news {
+    width: 65%;
+    background: white;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.main-img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.main-title {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.thumbs {
+    display: flex;
+    gap: 10px;
+}
+
+.thumbs img {
+    width: 110px;
+    height: 70px;
+    border-radius: 4px;
+}
+
+
+.latest-news {
+    width: 1100px;
+    margin: 30px auto;
+}
+
+.latest-news h3 {
+    border-bottom: 2px solid #d50000;
+    padding-bottom: 5px;
+}
+
+.latest-news ul {
+    list-style: none;
+    padding: 0;
+}
+
+.latest-news li {
+    padding: 6px 0;
+    font-size: 15px;
+}
+
+.latest-news a {
+    color: black;
+    text-decoration: none;
+}
+
+.latest-news span {
+    float: right;
+    color: #777;
+}
+
+.aktual {
+    width: 1100px;
+    margin: 30px auto;
+}
+
+.aktual-list {
+    display: flex;
+    gap: 20px;
+}
+
+.aktual-list img {
+    width: 250px;
+    height: 150px;
+    border-radius: 6px;
+}
+
